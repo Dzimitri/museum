@@ -1,0 +1,272 @@
+footer {
+    background-color: $color-background-dark;
+    position: relative;
+    padding: 75px 0px;
+
+    @media screen and (max-width: 1240px) {
+        padding: 50px 0px 78px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 40px 0px;
+    }
+
+    .container {
+        padding: 0px 20px;
+    }
+}
+
+footer::after {
+    content: "";
+    position: absolute;
+    top: 265px;
+    width: 100%;
+    height: 3px;
+    background-color: #666666;
+
+    @media screen and (max-width: 1240px) {
+        top: 243px;
+    }
+
+    @media screen and (max-width: 868px) {
+        top: 307px;
+    }
+
+    @media screen and (max-width: 568px) {
+        top: 297px;
+    }
+}
+
+.footer__container {
+    display: flex;
+
+    @media screen and (max-width: 868px) {
+        height: 308px;
+        //padding-top: 38px;
+        flex-wrap: wrap;
+        justify-content: start;
+        align-items: flex-start;
+        overflow: hidden;
+    }
+
+    .footer__logo {
+        display: flex;
+        //align-items: center;
+        flex-direction: column;
+        z-index: 10;
+        margin-top: 10px;
+
+        .footer__logo:hover {
+            color: $color-font-hover;
+            @extend %transition;
+        }
+
+        @media screen and (max-width: 568px) {
+            margin-top: 3px;
+        }
+
+        .logo-footer {
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            color: $color-font-light;
+            gap: 0 25px;
+
+            @media screen and (max-width: 568px) {
+                gap: 0 20px;
+            }
+
+            &>h2 {
+                @include font(28px, 31px, 400);
+                letter-spacing: 0.18em;
+
+                @media screen and (max-width: 568px) {
+                    @include font(16px, 18px, 400);
+                    letter-spacing: 0.31em;
+                }
+            }
+
+            &>svg {
+                @media screen and (max-width: 568px) {
+                    width: 29px;
+                    height: 16px;
+                }
+            }
+        }
+
+        .logo-footer:hover {
+            color: $color-font-hover;
+            @extend %transition;
+            opacity: 0.5;
+        }
+    }
+
+    .footer__navigation {
+        display: flex;
+        align-items: center;
+        margin-left: 139px;
+
+        @media screen and (max-width: 1240px) {
+            margin-left: 39px;
+        }
+
+        @media screen and (max-width: 868px) {
+            margin-left: 96px;
+        }
+
+        @media screen and (max-width: 568px) {
+            margin-left: 0px;
+        }
+
+        .footer__list {
+            display: flex;
+            //align-items: center;
+            flex-direction: column;
+            height: 128px;
+            width: 363px;
+            flex-wrap: wrap;
+            gap: 24px 168px;
+            margin-top: 15px;
+
+            @media screen and (max-width: 1240px) {
+                gap: 24px 68px;
+            }
+
+            @media screen and (max-width: 868px) {
+                gap: 25px 166px;
+                margin-top: 18px;
+            }
+
+            @media screen and (max-width: 568px) {
+                gap: 30px 90px;
+                margin-top: -8px;
+                height: 68px;
+                width: 380px;
+            }
+        }
+
+        .footer__nav-link {
+            @extend %font-roboto;
+            @include font(22px, 26px, 200);
+            letter-spacing: 0.09em;
+            color: $color-font-light;
+
+            &:hover {
+                color: $color-font-hover;
+                @extend %transition;
+            }
+
+            &:active {
+                color: $color-font-active;
+            }
+
+            @media screen and (max-width: 868px) {
+                @include font(18px, 21px, 200);
+                letter-spacing: 0.11em;
+            }
+
+            @media screen and (max-width: 568px) {
+                @include font(16px, 19px, 200);
+                letter-spacing: 0.12em;
+            }
+        }
+    }
+
+    .footer__links {
+        @media screen and (max-width: 868px) {
+            width: 340px;
+            margin: 0px 90px 40px auto;
+        }
+
+        @media screen and (max-width: 568px) {
+            width: 260px;
+            margin: 0px 60px 43px auto;
+        }
+    }
+
+    .footer-social-list {
+        display: flex;
+        margin: 87px 0 0 398px;
+        column-gap: 25px;
+
+        @media screen and (max-width: 1240px) {
+            margin: 95px 0 0 43px;
+        }
+
+        @media screen and (max-width: 868px) {
+            margin: -5px 0 0 0px;
+        }
+
+        @media screen and (max-width: 568px) {
+            margin: -5px 0 0 0px;
+            column-gap: 5px;
+        }
+    }
+
+    .social-link {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 48px;
+        height: 48px;
+        background: transparent;
+        border: 1px solid #666666;
+        border-radius: 50%;
+
+        &:hover svg {
+            filter: $color-font-hover;
+            @extend %transition;
+            opacity: 0.5;
+        }
+    }
+}
+
+.footer__info {
+    display: flex;
+    height: 24px;
+    width: 1440px;
+    padding-top: 100px;
+    justify-content: space-between;
+
+    @media screen and (max-width: 1240px) {
+        width: 100%;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding-top: 0px;
+    }
+}
+
+.info {
+    color: $color-font-light;
+    letter-spacing: 0.09em;
+
+    @media screen and (max-width: 568px) {
+        &:nth-child(2) {
+            display: none;
+        }
+
+        @include font(16px, 22px, 200);
+        letter-spacing: 0.12em;
+    }
+
+    &>a {
+        @extend %font-roboto;
+        @include font(22px, 25px, 200);
+        color: $color-font-light;
+
+        @media screen and (max-width: 568px) {
+            @include font(16px, 22px, 200);
+            letter-spacing: 0.12em;
+        }
+    }
+
+    &:hover a {
+        color: $color-font-hover;
+        @extend %transition;
+    }
+
+    &:active a {
+        color: $color-font-active;
+    }
+}

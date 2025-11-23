@@ -1,0 +1,324 @@
+.tickets-section {
+    position: relative;
+    padding: 75px 0px;
+
+    @media screen and (max-width: 1240px) {
+        padding: 50px 0px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 40px 0px;
+    }
+
+    .container {
+        @media screen and (max-width: 1240px) {
+            padding: 0px 20px;
+        }
+    }
+
+    .tickets-heading {
+        position: relative;
+        color: $color-font-active;
+    }
+
+    .tickets-heading:after {
+        //padding-bottom: 25px;
+        content: "";
+        position: absolute;
+        bottom: -30px;
+        left: 0;
+        width: 1440px;
+        height: 3px;
+        background-color: $color-background-dark-red;
+
+        @media screen and (max-width: 1240px) {
+            bottom: -18px;
+            width: 100%;
+        }
+
+        @media screen and (max-width: 868px) {
+            bottom: -23px;
+            width: 100%;
+        }
+    }
+
+    .tickets__block {
+        padding: 103px 0px 75px 0px;
+        display: flex;
+
+        @media screen and (max-width: 1240px) {
+            padding: 78px 0px 60px 0px;
+        }
+
+        @media screen and (max-width: 868px) {
+            padding: 63px 0px 37px 0px;
+        }
+
+        @media screen and (max-width: 568px) {
+            padding: 63px 0px 0px 0px;
+        }
+    }
+
+    .tickets__image {
+        flex: 0 1 50%;
+
+        @media screen and (max-width: 1240px) {
+            flex: 0 1 71%;
+            width: 100%;
+            height: 440px;
+            overflow: hidden;
+        }
+
+        @media screen and (max-width: 868px) {
+            flex: 0 1 61%;
+            height: 340px;
+        }
+
+        @media screen and (max-width: 568px) {
+            flex: 0 0 100%;
+            height: 160px;
+        }
+    }
+
+    .ticket__ticket-type {
+        flex: 0 1 25%;
+        display: flex;
+        flex-direction: column;
+        margin-left: 59px;
+        margin-bottom: 50px;
+        width: 100%;
+        gap: 25px 0;
+
+        @media screen and (max-width: 1240px) {
+            display: none;
+        }
+
+
+        .ticket__title {
+            padding-bottom: 25px
+        }
+
+        .ticket__radio-container {
+            @extend %font-roboto;
+            @include font(22px, 25px, 300);
+            @extend %transition;
+            display: block;
+            position: relative;
+            padding-left: 40px;
+            cursor: pointer;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+
+
+            &>input {
+                opacity: 0;
+                display: none;
+            }
+
+            &:hover {
+                opacity: 0.6;
+            }
+
+            .checkmark {
+                position: absolute;
+                height: 17px;
+                width: 17px;
+                top: 20%;
+                left: 0px;
+                border: 2px solid $color-font-dark;
+                border-radius: 50%;
+
+                &::after {
+                    content: "";
+                    position: absolute;
+                    left: 3px;
+                    top: 20%;
+                    border-radius: 50%;
+                    background: $color-font-dark;
+                    width: 7px;
+                    height: 7px;
+                    display: none;
+                }
+            }
+        }
+
+        input:checked~.checkmark:after {
+            display: block;
+        }
+    }
+
+    .ticket__amount {
+        display: flex;
+        margin-left: 238px;
+
+        @media screen and (max-width: 1240px) {
+            margin-left: 81px;
+        }
+
+        @media screen and (max-width: 868px) {
+            margin-left: 62px;
+        }
+
+        @media screen and (max-width: 568px) {
+            margin: 200px -278px;
+        }
+    }
+
+    .amount {
+        flex: 0 1 25%;
+        width: 100%;
+        display: flex;
+        align-items: flex-end;
+        flex-direction: column;
+
+        @media screen and (max-width: 1240px) {
+            align-items: flex-start;
+        }
+
+        @media screen and (max-width: 868px) {
+            align-items: center;
+        }
+
+        .ticket__title {
+            padding-bottom: 27px;
+
+            @media screen and (max-width: 868px) {
+                padding-bottom: 38px;
+            }
+
+            @media screen and (max-width: 568px) {
+                padding-bottom: 20px;
+            }
+        }
+
+        .amount__basic,
+        .amount__senior {
+            width: 150px;
+
+            @media screen and (max-width: 1240px) {
+                width: 175px;
+            }
+        }
+
+        &>.amount__basic:nth-child(2) {
+            padding-bottom: 10px;
+
+            @media screen and (max-width: 1240px) {
+                padding-bottom: 28px;
+            }
+
+            @media screen and (max-width: 868px) {
+                padding-bottom: 21px;
+            }
+        }
+    }
+
+    .amount__number {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: 3px solid $color-font-dark;
+        margin-top: 15px;
+
+        & button {
+            width: 44.5px;
+            height: 44px;
+            padding: 0 14px;
+            color: $color-font-dark;
+            background: $color-font-light;
+        }
+
+        .button-minus,
+        .button-plus {
+            height: 38px;
+            font-family: Roboto;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 32px;
+            line-height: 37px;
+        }
+
+        .number {
+            @extend %font-roboto;
+            @include font(22px, 26px, 300);
+            color: $color-font-dark;
+            width: 55px;
+            height: 44px;
+            text-align: center;
+            border: none;
+            background: transparent;
+            @extend %transition;
+
+            @media screen and (max-width: 1240px) {
+                margin-left: 14px;
+            }
+        }
+    }
+
+    .amount__total {
+        @extend %font-roboto;
+        @include font(28px, 33px, 700);
+        text-align: end;
+        background: transparent;
+        letter-spacing: 0.055em;
+        margin: 50px 0 60px;
+
+        @media screen and (max-width: 1240px) {
+            margin: 21px 0 68px;
+        }
+
+        @media screen and (max-width: 868px) {
+            margin: 35px 0 41px;
+        }
+
+        @media screen and (max-width: 568px) {
+            @include font(16px, 19px, 700);
+            margin: 38px 0 41px;
+            letter-spacing: 0em;
+        }
+    }
+
+    .ticket__buy-btn {
+        background: $color-background-dark;
+        width: 175px;
+        height: 50px;
+
+        @media screen and (max-width: 568px) {
+            @include font(16px, 18px, 700);
+            letter-spacing: 0.12em;
+        }
+
+        &:hover {
+            background: $color-font-hover;
+            color: $color-font-dark;
+            @extend %transition;
+        }
+    }
+
+    .parallax {
+        background-image: url("../../../src/assets/image/parallax.jpg");
+        background-size: cover;
+        background-position: center 71%;
+        width: 100%;
+        height: 400px;
+
+        @media screen and (max-width: 1240px) {
+            max-width: 1024px;
+            background-size: 185%;
+        }
+
+        @media screen and (max-width: 868px) {
+            max-width: 1024px;
+            background-size: 188%;
+            height: 304px;
+        }
+
+        @media screen and (max-width: 568px) {
+            background-size: 295%;
+            height: 300px;
+            margin-top: -160px;
+        }
+    }
+}

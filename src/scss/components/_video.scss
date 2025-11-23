@@ -1,0 +1,403 @@
+/*video-section*/
+.video-container {
+    position: relative;
+    padding: 75px 0px;
+    min-height: 900px;
+
+    @media screen and (max-width: 1240px) {
+        padding: 55px 20px 6px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 40px 20px 6px;
+        min-height: 837px;
+    }
+
+    @media screen and (max-width: 568px) {        
+        min-height: 551px;
+    }
+
+    .video-text-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .video-heading {
+        position: relative;
+        color: $color-font-active;
+    }
+
+    .video-text {
+        width: 720px;
+        @include font(22px, 38.5px, 300);
+        margin-top: 5px;
+
+        @media screen and (max-width: 1240px) {
+            display: none;
+        }
+    }
+}
+
+.video-player__container {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    height: 56%;
+    margin-top: 75px;
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+
+    @media screen and (max-width: 1240px) {
+        margin-top: 30px;
+    }
+
+    @media screen and (max-width: 868px) {
+        margin-top: 20px;
+    }
+
+    @media screen and (max-width: 568px) {
+        margin-top: 16px;
+    }
+}
+
+.video-player {
+    width: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    height: 40.5em;
+    background-repeat: no-repeat;
+
+    @media screen and (max-width: 1240px) {
+        height: 27.5em;
+    }
+
+    @media screen and (max-width: 868px) {
+        height: 20.5em;
+    }
+
+    @media screen and (max-width: 568px) {
+        height: 10.5em;
+    }
+}
+
+.button-play {
+    position: absolute;
+    z-index: 10;
+    top: 213px;
+    left: 609px;
+    background: none;
+    border: none;
+    @extend %transition;
+
+    &:hover {
+        opacity: 0.5;
+    }
+
+    @media screen and (max-width: 1240px) {
+        top: 112px;
+        left: 418px;
+
+        &>svg {
+            width: 151px;
+        }
+    }
+
+    @media screen and (max-width: 868px) {
+        top: 55px;
+        left: 323px;
+
+        &>svg {
+            width: 81px;
+        }
+    }
+
+    @media screen and (max-width: 568px) {
+        top: -24px;
+        left: 165px;
+
+        &>svg {
+            width: 50px;
+        }
+    }
+}
+
+.video-player__button {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    z-index: 20;
+    background-color: $color-font-dark;
+    width: 100%;
+    height: 85px;
+    bottom: 0;
+    align-items: center;
+    column-gap: 46px;
+    padding: 0px 30px;
+
+    @media screen and (max-width: 1240px) {
+        height: 64px;
+        bottom: 0;
+        column-gap: 0px;
+        padding: 0px 40px;
+    }
+
+    @media screen and (max-width: 868px) {
+        height: 57px;
+        bottom: 0;
+        column-gap: 0px;
+        padding: 0px 29px;
+    }
+
+    @media screen and (max-width: 568px) {
+        height: 58px;
+        padding: 0px 20px;
+    }
+
+    .play-button,
+    .button-volume,
+    .button-fullscreen {
+        //margin-left: 27px;
+        background: none;
+        @extend %transition;
+
+        &:hover {
+            opacity: 0.5;
+        }
+
+        @media screen and (max-width: 1240px) {
+            margin-top: 8px;
+        }
+    }
+
+    @media screen and (max-width: 1240px) {
+        .button-volume>svg {
+            width: 28px;
+            height: 25px;
+        }
+
+        .button-fullscreen>svg {
+            width: 30px;
+            height: 30px;
+        }
+    }
+
+    @media screen and (max-width: 568px) {
+        .play-button>svg {
+            width: 14px;
+            height: 18px;
+        }
+
+        .button-volume>svg {
+            width: 18px;
+            height: 14px;
+        }
+
+        .button-fullscreen>svg {
+            width: 18px;
+            height: 18px;
+        }
+    }
+
+    .input__video-progress {
+        background: linear-gradient(to right, $color-background-dark-red 54%, #723636 0%,
+                #C4C4C4 0%, #C4C4C4 100%);
+        border: solid 0px $color-font-light;
+        border-radius: 0px;
+        height: 8px;
+        width: 67%;
+        outline: none;
+        transition: background 450ms ease-in;
+        -webkit-appearance: none;
+        accent-color: white; //изменяет только цвет ползунка
+
+        @media screen and (max-width: 1240px) {
+            width: 63%;
+        }
+
+        @media screen and (max-width: 868px) {
+            position: absolute;
+            width: 100%;
+            top: -5px;
+            left: 0;
+        }
+
+        @media screen and (max-width: 568px) {
+            position: absolute;
+            width: 100%;
+            height: 4px;
+            top: 4px;
+            left: 0;
+        }
+    }
+
+    .input__volume-progress {
+        background: linear-gradient(to right, $color-background-dark-red 42%, #723636 0%,
+                #C4C4C4 0%, #C4C4C4 100%);
+        transition: background 450ms ease-in;
+        -webkit-appearance: none;
+        width: 11%;
+        height: 8px;
+        accent-color: white;
+
+        @media screen and (max-width: 1240px) {
+            width: 16%;
+        }
+
+        @media screen and (max-width: 868px) {
+            width: 71%;
+        }
+
+        @media screen and (max-width: 568px) {
+            width: 60%;
+            height: 4px;
+            margin-top: 9px;
+        }
+    }
+}
+
+.video-slider {
+    position: relative;
+    max-width: 1440px;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    column-gap: 42px;
+    padding-top: 40px;
+
+    @media screen and (max-width: 868px) {
+        padding-top: 20px;
+        column-gap: 19px;
+
+        &>:nth-child(3) {
+            display: none;
+        }
+    }
+
+    @media screen and (max-width: 568px) {
+        padding-top: 40px;
+        column-gap: 19px;
+    }
+
+    .video-slider__card {
+        position: relative;
+        width: 452px;
+        height: 254px;
+
+        @media screen and (max-width: 1240px) {
+            width: 300px;
+            height: 170px;
+        }
+
+        @media screen and (max-width: 868px) {
+            width: 355px;
+            height: 200px;
+        }
+
+        @media screen and (max-width: 568px) {
+            width: 180px;
+            height: 101px;
+        }
+    }
+
+    .video-slider__title {
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        position: absolute;
+        flex-direction: row;
+        width: 406px;
+        top: 7%;
+        left: 2%;
+        column-gap: 10px;
+    }
+
+    .video-slider__icon {
+        background-image: url("../../../../museum/src/assets/svg/icon-video.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 40px;
+        height: 40px;
+        display: block;
+
+        @media screen and (max-width: 568px) {
+            margin: 3px 0px 4px 6px;
+        }
+    }
+
+    .slider__title {
+        @include font(18px, 38.5px, 400);
+        color: $color-font-light;
+    }
+
+    .video-slider__button {
+        position: absolute;
+        top: 41%;
+        left: 43%;
+        cursor: pointer;
+
+        @media screen and (max-width: 1240px) {
+            top: 36%;
+            left: 39%;
+        }
+
+        @media screen and (max-width: 568px) {
+            top: 27%;
+            left: 31%;
+        }
+
+        &:hover path:first-child {
+            fill: $color-font-hover;
+            //opacity: 0.5;
+        }
+    }
+
+    .video-slider__image {
+        width: 452px;
+        height: 254px;
+
+        @media screen and (max-width: 1240px) {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+.video-slider__pagination {
+    padding-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    @media screen and (max-width: 1240px) {
+        padding: 40px 0 54px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 20px 0 28px;
+    }
+
+    @media screen and (max-width: 568px) {
+        padding: 40px 0 28px;
+
+        &>svg {
+            width: 174px;
+            height: 8px;
+        }
+    }
+
+    &:hover circle {
+        fill: $color-background-dark-red;
+        transition: fill 0.3s ease 0.1s;
+    }
+}
+
+.video-slider__pagination:hover path[fill-rule="evenodd"] {
+    fill: #710707;
+    transition: fill 0.3s ease;
+}

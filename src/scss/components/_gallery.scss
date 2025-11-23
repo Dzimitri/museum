@@ -1,0 +1,251 @@
+/*gallery-section*/
+.gallery-section {
+    background-color: $color-background-dark;
+    position: relative;
+    padding: 75px 0px;
+    height: 2202px;
+    overflow-y: hidden;
+
+    @media screen and (max-width: 1240px) {
+        padding: 50px 20px;
+        height: 1460px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 40px 20px;
+        height: 1220px;
+    }
+
+    @media screen and (max-width: 568px) {
+        padding: 40px 20px;
+        height: 757px;
+    }
+
+    .gallery-heading {
+        color: $color-font-light;
+        padding-bottom: 75px;
+
+        @media screen and (max-width: 1240px) {
+            padding-bottom: 50px;
+        }
+    }
+
+    .gallery-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px 36px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .gallery-container::before {
+        position: absolute;
+        content: "";
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+        width: 100%;
+        height: 360px;
+        bottom: 390px;
+        left: 0;
+        z-index: 10;
+
+        @media screen and (max-width: 1240px) {
+            bottom: 318px;
+        }
+
+        @media screen and (max-width: 568px) {
+            bottom: 366px;
+        }
+    }
+
+
+    .gallery-container__image {
+        width: calc(33.333% - 10.66px);
+        /* 3 изображения в строку с gap */
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        max-width: 456px;
+        height: 100%;
+
+        @media screen and (max-width: 1240px) {
+            width: calc(33.333% - 24.66px);
+        }
+
+        @media screen and (max-width: 868px) {
+            width: calc(53% - 36.66px);
+        }
+
+        @media screen and (max-width: 568px) {
+            width: calc(54% - 27px);
+        }
+    }
+
+    .gallery-container__image:nth-child(1),
+    .gallery-container__image:nth-child(3),
+    .gallery-container__image:nth-child(4),
+    .gallery-container__image:nth-child(6),
+    .gallery-container__image:nth-child(7) {
+        transform: translateY(53px);
+    }
+
+    .gallery-container__image:nth-child(2) {
+        transform: translateY(6px);
+    }
+
+    .gallery-container__image:nth-child(5),
+    .gallery-container__image:nth-child(8),
+    .gallery-container__image:nth-child(11) {
+        transform: translateY(-112px);
+    }
+
+    .gallery-container__image:nth-child(9),
+    .gallery-container__image:nth-child(10) {
+        transform: translateY(-62px);
+    }
+
+    .gallery-container__image:nth-child(12) {
+        transform: translateY(-175px);
+    }
+
+    @media screen and (max-width: 1240px) {
+
+        .gallery-container__image:nth-child(4),
+        .gallery-container__image:nth-child(6),
+        .gallery-container__image:nth-child(9) {
+            display: none;
+        }
+
+        .gallery-container__image:nth-child(1) {
+            transform: translate(1px, 386px);
+        }
+
+        .gallery-container__image:nth-child(2) {
+            transform: translate(-339px, 55px);
+        }
+
+        .gallery-container__image:nth-child(3) {
+            transform: translate(-339px, 6px);
+        }
+
+        .gallery-container__image:nth-child(5) {
+            transform: translate(340px, 9px);
+        }
+
+        .gallery-container__image:nth-child(7) {
+            transform: translate(341px, 310px);
+        }
+
+        .gallery-container__image:nth-child(8) {
+            transform: translate(1px, -93px);
+        }
+
+        .gallery-container__image:nth-child(10) {
+            transform: translate(681px, 236px);
+        }
+
+        .gallery-container__image:nth-child(11) {
+            transform: translate(-339px, 312px);
+        }
+
+        .gallery-container__image:nth-child(12) {
+            transform: translate(1px, -753px);
+        }
+
+        .gallery-container__image:nth-child(13) {
+            transform: translate(341px, -393px);
+        }
+
+        .gallery-container__image:nth-child(14) {
+            transform: translate(1px, -139px);
+        }
+
+        .gallery-container__image:nth-child(15) {
+            transform: translate(-679px, -419px);
+        }
+    }
+
+    @media screen and (max-width: 868px) {
+
+        .gallery-container__image:nth-child(1),
+        .gallery-container__image:nth-child(2),
+        .gallery-container__image:nth-child(5),
+        .gallery-container__image:nth-child(6),
+        .gallery-container__image:nth-child(8),
+        .gallery-container__image:nth-child(9),
+        .gallery-container__image:nth-child(10),
+        .gallery-container__image:nth-child(11),
+        .gallery-container__image:nth-child(14) {
+            display: none;
+        }
+
+        .gallery-container__image:nth-child(3) {
+            transform: translate(0px, 415px);
+        }
+
+        .gallery-container__image:nth-child(4) {
+            transform: translate(378px, 106px);
+            display: flex;
+        }
+
+        .gallery-container__image:nth-child(7) {
+            transform: translate(2px, -881px);
+        }
+
+        .gallery-container__image:nth-child(12) {
+            transform: translate(377px, -1015px);
+        }
+
+        .gallery-container__image:nth-child(13) {
+            transform: translate(378px, -1587px);
+        }
+
+        .gallery-container__image:nth-child(15) {
+            transform: translate(2px, -986px);
+        }
+    }
+
+    @media screen and (max-width: 568px) {
+
+        .gallery-container__image:nth-child(1),
+        .gallery-container__image:nth-child(2),
+        .gallery-container__image:nth-child(5),
+        .gallery-container__image:nth-child(8),
+        .gallery-container__image:nth-child(9),
+        .gallery-container__image:nth-child(10),
+        .gallery-container__image:nth-child(13),
+        .gallery-container__image:nth-child(15) {
+            display: none;
+        }
+
+        .gallery-container__image:nth-child(3) {
+            transform: translate(0px, 40px);
+        }
+
+        .gallery-container__image:nth-child(4) {
+            transform: translate(202px, -253px);
+        }
+
+        .gallery-container__image:nth-child(6) {
+            transform: translate(202px, -254px);
+            display: block;
+        }
+
+        .gallery-container__image:nth-child(7) {
+            transform: translate(201px, -104px);
+            display: block;
+        }
+
+        .gallery-container__image:nth-child(11) {
+            transform: translate(0px, -608px);
+            display: block;
+        }
+
+        .gallery-container__image:nth-child(12) {
+            transform: translate(202px, -703px);
+        }
+
+        .gallery-container__image:nth-child(14) {
+            transform: translate(0px, -775px);
+            display: block;
+        }
+    }
+}

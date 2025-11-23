@@ -1,0 +1,158 @@
+/*visiting-section*/
+.visiting-section {
+    position: relative;
+    padding: 75px 0px;
+
+    @media screen and (max-width: 1240px) {
+        padding: 55px 20px;
+    }
+
+    @media screen and (max-width: 868px) {
+        padding: 42px 20px 77px;
+    }
+
+    @media screen and (max-width: 568px) {
+        padding: 42px 20px 36px;
+    }
+
+    .visiting-heading {
+        position: relative;
+        color: $color-font-active;
+    }
+
+    .visiting-heading:after {
+        //padding-bottom: 25px;
+        content: "";
+        position: absolute;
+        bottom: -30px;
+        left: 0;
+        width: 1440px;
+        height: 3px;
+        background-color: $color-background-dark-red;
+
+        @media screen and (max-width: 1240px) {
+            width: 100%;
+            bottom: -13px;
+        }
+
+        @media screen and (max-width: 868px) {
+            bottom: -23px;
+        }
+
+        @media screen and (max-width: 568px) {
+            bottom: -21px;
+        }
+    }
+
+    .visiting-tour-container {
+        position: relative;
+        padding-top: 105px;
+        display: flex;
+        flex-wrap: wrap;
+        overflow: hidden;
+        align-items: center;
+        gap: 75px 60px;
+
+        @media screen and (max-width: 1240px) {
+            padding-top: 75px;
+            gap: 59px 0px;
+            align-items: stretch;
+            justify-content: space-evenly;
+        }
+
+        @media screen and (max-width: 868px) {
+            padding-top: 60px;
+            gap: 36px 0px;
+        }
+
+        @media screen and (max-width: 568px) {
+            gap: 39px 0px;
+        }
+
+        .visiting-cards {
+            position: relative;
+            cursor: pointer;
+
+            @media screen and (max-width: 1240px) {
+                flex: 0 1 33.5%;
+            }
+
+            @media screen and (max-width: 868px) {
+                flex: 0 1 38.5%;
+            }
+
+            @media screen and (max-width: 568px) {
+                flex: 0 1 73%;
+            }
+        }
+
+        .card-img {
+            @media screen and (max-width: 1240px) {
+                width: 100%;
+            }
+        }
+
+        .visiting-cards:hover {
+            .card-heading:after {
+                width: 100%;
+            }
+        }
+
+        .card-heading {
+            position: relative;
+            margin-top: 21px;
+        }
+
+        .card-heading:after {
+            content: "";
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            width: 68%;
+            height: 2px;
+            background-color: $color-background-dark-red;
+            transition: 0.5s;
+
+            @media screen and (max-width: 1240px) {
+                width: 46%;
+            }
+
+            @media screen and (max-width: 868px) {
+                width: 53%;
+                bottom: -9px;
+            }
+
+            @media screen and (max-width: 568px) {
+                width: 53%;
+                bottom: -13px;
+            }
+        }
+
+        .visiting-virtual-tour {
+            margin-top: 23px;
+
+            @media screen and (max-width: 1240px) {
+                margin-top: 24px;
+            }
+
+            @media screen and (max-width: 868px) {
+                @include font(18px, 21px, 200);
+            }
+
+            @media screen and (max-width: 568px) {
+                @include font(16px, 19px, 200);
+            }
+        }
+
+        .visiting-map {
+            @include font(18px, 21px, 200);
+            margin-top: 10px;
+
+            @media screen and (max-width: 1240px) {
+                @include font(16px, 19px, 200);
+            }
+        }
+    }
+
+
+}

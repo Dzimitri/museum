@@ -1,0 +1,149 @@
+.contacts-section {
+    position: relative;
+    padding-bottom: 70px;
+    height: 684px;
+
+    @media screen and (max-width: 1240px) {
+        padding: 0px 20px;
+    }
+
+    @media screen and (max-width: 868px) {
+        height: 883px;
+    }
+
+    @media screen and (max-width: 568px) {
+        height: 595px;
+    }
+
+
+    .contacts-heading {
+        position: relative;
+        color: $color-font-active;
+    }
+
+    .contacts-heading:after {
+        content: "";
+        position: absolute;
+        bottom: -30px;
+        left: 0;
+        width: 1440px;
+        height: 3px;
+        background-color: $color-background-dark-red;
+
+        @media screen and (max-width: 1240px) {
+            bottom: -18px;
+            width: 100%;
+        }
+
+        @media screen and (max-width: 868px) {
+            bottom: -21px;
+            width: 100%;
+        }
+
+        @media screen and (max-width: 568px) {
+            bottom: -23px;
+            width: 100%;
+        }
+    }
+
+    .contacts__container {
+        display: flex;
+        column-gap: 202px;
+
+        @media screen and (max-width: 1240px) {
+            column-gap: 16px;
+        }
+
+        @media screen and (max-width: 868px) {
+            column-gap: 16px;
+            flex-direction: column;
+        }
+    }
+
+    .contacts__subheading {
+        @extend %font-roboto;
+        @include font(28px, 33px, 500);
+        padding: 103px 0 50px 0;
+        text-transform: none;
+        letter-spacing: 0;
+
+        @media screen and (max-width: 1240px) {
+            @include font(24px, 27px, 500);
+            padding: 79px 0 34px 0;
+            width: 185px;
+        }
+
+        @media screen and (max-width: 868px) {
+            @include font(20px, 23px, 500);
+            padding: 61px 0 40px 0;
+            width: 185px;
+        }
+
+        @media screen and (max-width: 568px) {
+            @include font(16px, 19px, 500);
+            padding: 61px 0 40px 0;
+            width: 185px;
+        }
+    }
+
+    .contacts_list li {
+        @extend %font-roboto;
+        @include font(22px, 25px, 300);
+        padding-bottom: 25px;
+        color: $color-font-dark;
+
+        @media screen and (max-width: 1240px) {
+            @include font(20px, 23px, 300);
+            width: 274px;
+            padding-bottom: 16px;
+        }
+
+        @media screen and (max-width: 868px) {
+            @include font(18px, 20px, 300);
+            width: 274px;
+            padding-bottom: 17px;
+        }
+
+        @media screen and (max-width: 568px) {
+            @include font(16px, 18px, 300);
+        }
+
+        &>a {
+            color: $color-font-dark;
+        }
+
+        &:hover a {
+            color: $color-font-hover;
+            @extend %transition;
+        }
+
+        &:active a {
+            color: $color-font-active;
+        }
+    }
+
+    .contacts__map {
+        margin-top: 103px;
+
+        @media screen and (max-width: 1240px) {
+            margin-top: 78px;
+            width: 100%;
+
+            &>img {
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 868px) {
+            margin-top: 23px;
+        }
+
+       /* @media screen and (max-width: 568px) {
+            margin-top: 23px;
+
+            &>img {
+                height: 248px;
+            }
+        }*/
+    }
+}

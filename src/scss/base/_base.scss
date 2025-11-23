@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    /*outline: 1px solid red !important;*/
+    /* подсвечивает все элементы для нахождения от чего горизонтальный скролл*/
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+h1 {
+    @extend %font-forum;
+    @include font(28px, 31px, 400);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+
+    @media screen and (max-width: 568px) {
+        @include font(16px, 18px, 400);
+        letter-spacing: 0.31em;
+    }
+}
+
+h2 {
+    @extend %font-forum;
+    @include font(80px, 90px, 400);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    @media screen and (max-width: 1240px) {
+        @include font(50px, 90px, 400);
+        letter-spacing: 0.1em;
+    }
+
+    @media screen and (max-width: 868px) {
+        @include font(40px, 60px, 400);
+        letter-spacing: 0.12em;
+    }
+
+    @media screen and (max-width: 568px) {
+        @include font(28px, 40px, 400);
+        letter-spacing: 0.18em;
+    }
+}
+
+h3 {
+    @extend %font-forum;
+    @include font(32px, 35px, 400);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: $color-font-dark;
+
+    @media screen and (max-width: 1240px) {
+        @include font(28px, 31px, 400);
+        letter-spacing: 0.11em;
+    }
+
+    @media screen and (max-width: 868px) {
+        @include font(22px, 25px, 400);
+        letter-spacing: 0.14em;
+    }
+
+    @media screen and (max-width: 568px) {
+        @include font(18px, 20px, 400);
+        letter-spacing: 0.28em;
+    }
+}
+
+h4 {
+    @extend %font-roboto;
+    @include font(28px, 33px, 700);
+    letter-spacing: 0em;
+    color: $color-font-dark;
+
+    @media screen and (max-width: 568px) {
+        @include font(16px, 19px, 700);
+    }
+}
+
+h5 {
+    @extend %font-roboto;
+    @include font(22px, 25px, 300);
+
+    @media screen and (max-width: 568px) {
+        @include font(16px, 19px, 300);
+    }
+}
+
+button {
+    @extend %font-roboto;
+    @include font(22px, 25px, 300);
+    letter-spacing: 0.09em;
+    text-align: center;
+    color: $color-font-light;
+    cursor: pointer;
+    border: none;
+}
+
+p {
+    @extend %font-roboto;
+    @include font(22px, 25px, 200);
+    color: $color-font-dark;
+
+    @media screen and (max-width: 1240px) {
+        @include font(20px, 23px, 200);
+    }
+}
